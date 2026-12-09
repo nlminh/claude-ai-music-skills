@@ -87,15 +87,15 @@ Detailed criteria for each lyric review checkpoint.
 
 | Word | Must clarify | Options |
 |------|-------------|---------|
-| live | Always | lyve (alive) or liv (performance) |
+| live | Always | liv (verb: to live) or lyve (adjective: live show) |
 | read | If past tense | red |
 | lead | If metal | led |
 | wind | If coil/turn | wined |
 | close | If shut | clohz |
 | tear | If rip | tare |
-| bass | If fish | bass (rhymes with "pass") |
+| bass | If fish | bas (rhymes with "pass") |
 | wound | If coiled | wownd |
-| bow | If bend | bow (rhymes with "cow") |
+| bow | If bend | bau (rhymes with "cow") |
 
 ---
 

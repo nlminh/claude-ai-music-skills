@@ -10,15 +10,15 @@ Words spelled identically but pronounced differently based on meaning:
 
 | Word | Meaning A | Meaning B | FIX |
 |------|-----------|-----------|-----|
-| live | LYVE (alive, verb) | LIV (performance, adj) | ALWAYS clarify |
+| live | LIV (verb: to live, reside) | LYVE (adjective: live show, going live) | ALWAYS clarify |
 | read | REED (present) | RED (past) | Use "red" for past |
 | lead | LEED (guide) | LED (metal) | Use "led" for metal |
 | wind | WIND (air) | WYNED (coil) | Use "wyned" for coil |
 | close | KLOHS (near) | KLOHZ (shut) | Use "clohz" for shut |
 | tear | TEER (cry) | TARE (rip) | Use "tare" for rip |
-| bass | BAYSS (music) | BASS (fish) | Use "bass" for fish |
+| bass | BAYSS (music) | BAS (fish) | Use "bas" for fish |
 | wound | WOOND (injury) | WOWND (coiled) | Use "wownd" for coil |
-| bow | BOH (ribbon) | BOW (bend) | Use "bow" for bend |
+| bow | BOH (ribbon) | BAU (bend) | Use "bau" for bend |
 | minute | MIN-it (time) | my-NOOT (tiny) | Use "my-noot" for tiny |
 | desert | DEZ-ert (sand) | dih-ZERT (abandon) | Use "dih-zert" for abandon |
 | object | OB-ject (thing) | ob-JECT (protest) | Use "ob-ject" for protest |
@@ -65,7 +65,6 @@ Words spelled identically but pronounced differently based on meaning:
 | Jose | "joe-SAY" | Ho-zay |
 | Maria | "muh-REE-uh" | Mah-ree-ah |
 | Mikhail | "mih-KYLE" | Mee-kah-eel |
-| Bjork | "bee-YORK" | Bee-york |
 
 ---
 
@@ -76,7 +75,7 @@ Words spelled identically but pronounced differently based on meaning:
 | FBI | Individual letters | F-B-I |
 | CIA | Individual letters | C-I-A |
 | NSA | Individual letters | N-S-A |
-| NASA | Word | Nah-sah |
+| NASA | Word | Nass-uh |
 | SCUBA | Word | Scoo-bah |
 | RICO | Word | Ree-koh |
 | GPS | Individual letters | G-P-S |

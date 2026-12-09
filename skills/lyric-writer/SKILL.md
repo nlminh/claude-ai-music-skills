@@ -332,7 +332,7 @@ Before finalizing:
 | Acronyms | GPS, FBI | G-P-S, F-B-I |
 | Tech terms | Linux, SQL | Lin-ucks, sequel |
 | Numbers | ninety-three | '93 |
-| Homographs | live (verb) | lyve or liv |
+| Homographs | live | liv (verb) or lyve (adjective) |
 
 ### Homograph Handling (Suno Pronunciation)
 
@@ -358,7 +358,7 @@ The pronunciation-specialist resolves complex cases (regional accents, character
 
 | Word | Pronunciation A | Phonetic | Pronunciation B | Phonetic |
 |------|----------------|----------|-----------------|----------|
-| live | real-time/broadcast | lyve | reside/exist | live |
+| live | real-time/broadcast | lyve | reside/exist | liv |
 | read | present tense | reed | past tense | red |
 | lead | to guide | leed | metal | led |
 | wound | injury | woond | past of wind | wownd |

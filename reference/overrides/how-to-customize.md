@@ -81,7 +81,7 @@ Different overrides merge differently:
 
 Base guide (`/reference/suno/pronunciation-guide.md`):
 ```markdown
-| live (verb) | live | lyve | "I live here" |
+| live (verb) | live | liv | "I live here" |
 ```
 
 Your override (`{overrides}/pronunciation-guide.md`):
