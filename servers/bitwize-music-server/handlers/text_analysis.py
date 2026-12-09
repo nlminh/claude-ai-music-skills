@@ -37,7 +37,7 @@ logger = logging.getLogger(__name__)
 # Loaded from the pronunciation guide but kept as a compiled set for fast scanning.
 _HIGH_RISK_HOMOGRAPHS = {
     "live": [
-        {"pron_a": "LIV (live performance)", "pron_b": "LYVE (alive, living)"},
+        {"pron_a": "LIV (verb: to live, reside)", "pron_b": "LYVE (adjective: live show, going live)"},
     ],
     "read": [
         {"pron_a": "REED (present tense)", "pron_b": "RED (past tense)"},

@@ -77,12 +77,12 @@ Same spelling, different pronunciation. **ALWAYS require clarification.**
 
 | Word | Options | Fix |
 |------|---------|-----|
-| live | LYVE (verb) / LIV (adjective) | "lyve" or "liv" |
+| live | LIV (verb) / LYVE (adjective) | "liv" or "lyve" |
 | read | REED (present) / RED (past) | "reed" or "red" |
 | lead | LEED (guide) / LED (metal) | "leed" or "led" |
-| wind | WYND (air) / WINED (coil) | "wynd" or "wined" |
+| wind | WIND (air) / WYND (coil) | "wihnd" or "wynd" |
 | tear | TEER (cry) / TARE (rip) | "teer" or "tare" |
-| bass | BAYSS (music) / BASS (fish) | "bayss" or "bass" |
+| bass | BAYSS (music) / BAS (fish) | "bayss" or "bas" |
 
 ### 2. Tech Terms
 Suno often mispronounces tech words:
@@ -98,7 +98,7 @@ Non-English names need phonetic spelling:
 
 ### 4. Acronyms
 3-letter acronyms → spell out with hyphens (FBI → F-B-I)
-Word-like acronyms → phonetic (RICO → Ree-koh, NASA → Nah-sah)
+Word-like acronyms → phonetic (RICO → Ree-koh, NASA → Nass-uh)
 
 ### 5. Numbers
 - Years: Use apostrophes ('93) or words (nineteen ninety-three)
@@ -181,7 +181,7 @@ PRONUNCIATION RISKS FOUND (3):
 
 Line V1:3 -> "We live in darknet spaces"
   Risk: "live" is homograph
-  Options: "lyve" (verb) or "liv" (adjective)
+  Options: "liv" (verb) or "lyve" (adjective)
   -> Needs clarification
 
 Line C:1 -> "SQL injection in the code"
@@ -192,7 +192,7 @@ Line C:1 -> "SQL injection in the code"
 Line V2:5 -> "Reading Linux logs at 3AM"
   Risk: "Linux" commonly mispronounced
   Fix: "Lin-ucks"
-  -> Auto-fix: "Reading Lin-ucks logs at 3 A-M"
+  -> Auto-fix: "Reading Lin-ucks logs at three A-M"
 ```
 
 ### Step 4: User Confirmation
@@ -227,7 +227,7 @@ If given a track file, update these sections:
 | Word/Phrase | Phonetic | Notes |
 |-------------|----------|-------|
 | Jose Diaz | Ho-say Dee-ahz | Spanish name |
-| live | lyve | Verb form (to reside) |
+| live | liv | Verb form (to reside) |
 | SQL | S-Q-L | Spell out |
 ```
 

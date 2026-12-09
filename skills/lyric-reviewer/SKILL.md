@@ -188,11 +188,11 @@ When you detect a homograph (live, read, lead, wind, tear, bass, bow, etc.):
 | live | verb (to live) | liv | adjective (live show) | lyve |
 | read | present tense | reed | past tense | red |
 | lead | verb (to lead) | leed | noun (metal) | led |
-| wind | noun (air) | wind | verb (to wind) | wynd |
+| wind | noun (air) | wihnd | verb (to wind) | wynd |
 | tear | noun (crying) | teer | verb (to rip) | tare |
-| bass | noun (fish) | bass | noun (music) | bayss |
-| bow | noun (ribbon) | boh | verb (to bow) | bow |
-| close | verb (to close) | cloze | adjective (near) | close |
+| bass | noun (fish) | bas | noun (music) | bayss |
+| bow | noun (ribbon) | boh | verb (to bow) | bau |
+| close | verb (to close) | cloze | adjective (near) | klohs |
 
 ---
 

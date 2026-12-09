@@ -13,7 +13,7 @@ Suno reads lyrics literally. It doesn't understand context the way humans do. Wh
 
 **IPA Note**: IPA (International Phonetic Alphabet) is **not natively supported** by Suno despite community requests. Use the phonetic spelling approaches documented below instead.
 
-**Example**: "LiveJournal confessions" was sung as "LIV-journal" (like a live performance) instead of "LYVE-journal" (like alive).
+**Example**: "LiveJournal confessions" was sung as "LIV-journal" (as in "I live here") instead of "LYVE-journal" (as in "a live show").
 
 ## Homographs Reference
 
@@ -23,9 +23,9 @@ Words spelled the same but pronounced differently depending on meaning.
 
 | Word | Pronunciation A | Pronunciation B | Example Context |
 |------|-----------------|-----------------|-----------------|
-| **live** | /lɪv/ (LIV) - live performance, live show | /laɪv/ (LYVE) - alive, living, to reside | See detailed "live" section below |
+| **live** | /lɪv/ (LIV) - verb: to live, reside, exist | /laɪv/ (LYVE) - adjective/adverb: live show, live wire, going live | See detailed "live" section below |
 | **read** | /riːd/ (REED) - present tense | /rɛd/ (RED) - past tense | "I read it yesterday" = RED |
-| **lead** | /liːd/ (LEED) - guide, metal band | /lɛd/ (LED) - the metal | "Lead pipes" = LED |
+| **lead** | /liːd/ (LEED) - guide, lead singer | /lɛd/ (LED) - the metal | "Lead pipes" = LED |
 | **wind** | /wɪnd/ (WIND) - breeze | /waɪnd/ (WYND) - turn, coil | "Wind the clock" = WYND |
 | **close** | /kloʊs/ (KLOHS) - near | /kloʊz/ (KLOHZ) - shut | "Close the door" = KLOHZ |
 | **tear** | /tɪr/ (TEER) - from crying | /tɛr/ (TAIR) - rip | "Tear the page" = TAIR |
@@ -48,35 +48,35 @@ Words spelled the same but pronounced differently depending on meaning.
 
 The word "live" is one of the most common pronunciation problems in Suno. **Always clarify which meaning is intended.**
 
-#### LYVE (rhymes with "five") - alive, living, to reside
+#### LIV (rhymes with "give") - verb: to live, reside, exist
 
 | Intended | Problem | Fix Options |
 |----------|---------|-------------|
-| "live your life" | May say LIV | Use "lyve your life" or rewrite to "living your life" |
-| "live and breathe" | May say LIV | Use "lyve and breathe" or "alive and breathing" |
-| "I live here" | May say LIV | Use "I lyve here" or "I'm living here" or "I reside here" |
-| "LiveJournal" | May say LIV-journal | Use "Life-journal" or "Lyve-journal" |
-| "live wire" | May say LIV wire | Use "lyve wire" |
-| "alive" | Usually fine | No fix needed |
+| "live your life" | May say LYVE | Use "liv your life" or rewrite to "living your life" |
+| "live and breathe" | May say LYVE | Use "liv and breathe" or "living and breathing" |
+| "I live here" | May say LYVE | Use "I liv here" or "I'm living here" or "I reside here" |
 | "living" | Usually fine | No fix needed |
 
-#### LIV (rhymes with "give") - live performance, live show, broadcasting
+#### LYVE (rhymes with "five") - adjective/adverb: live performance, live show, broadcasting
 
 | Intended | Problem | Fix Options |
 |----------|---------|-------------|
-| "live performance" | May say LYVE | Use "liv performance" or rewrite to "performing live" |
-| "live show" | May say LYVE | Use "liv show" or "concert" |
-| "live broadcast" | May say LYVE | Use "liv broadcast" or "broadcasting now" |
-| "live audience" | May say LYVE | Use "liv audience" or "studio audience" |
-| "going live" | May say LYVE | Use "going liv" or "on air now" |
-| "live stream" | May say LYVE | Use "liv stream" or "streaming now" |
+| "live performance" | May say LIV | Use "lyve performance" or rewrite to "on-stage performance" |
+| "live show" | May say LIV | Use "lyve show" or "concert" |
+| "live broadcast" | May say LIV | Use "lyve broadcast" or "broadcasting now" |
+| "live audience" | May say LIV | Use "lyve audience" or "studio audience" |
+| "going live" | May say LIV | Use "going lyve" or "on air now" |
+| "live stream" | May say LIV | Use "lyve stream" or "streaming now" |
+| "live wire" | May say LIV wire | Use "lyve wire" |
+| "LiveJournal" | May say LIV-journal | Use "Life-journal" or "Lyve-journal" |
+| "alive" | Usually fine | No fix needed |
 
 #### Quick Decision Guide
 
 Ask yourself: **Does it rhyme with "five" or "give"?**
 
-- "I want to **live** my dreams" → LYVE (rhymes with five) → use "lyve" or "living"
-- "We're going **live** on air" → LIV (rhymes with give) → use "liv" or rewrite
+- "I want to **live** my dreams" → LIV (rhymes with give) → use "liv" or "living"
+- "We're going **live** on air" → LYVE (rhymes with five) → use "lyve" or rewrite
 
 ### Medium-Risk Homographs
 
@@ -104,7 +104,7 @@ Ask yourself: **Does it rhyme with "five" or "give"?**
 | **increase** | IN-krees (noun) / in-KREES (verb) | Context usually clear |
 | **insert** | IN-sert (noun) / in-SERT (verb) | Context usually clear |
 | **insult** | IN-sult (noun) / in-SULT (verb) | Context usually clear |
-| **invalid** | IN-va-lid (adj, not valid) / in-VA-lid (noun, sick person) | Rare noun |
+| **invalid** | in-VAL-id (adj, not valid) / IN-va-lid (noun, sick person) | Rare noun |
 | **misprint** | MIS-print (noun) / mis-PRINT (verb) | Rare word |
 | **moderate** | MOD-er-it (adj) / MOD-er-ayt (verb) | Context usually clear |
 | **perfect** | PER-fekt (adj) / per-FEKT (verb) | "Perfect the art" = verb |
@@ -120,13 +120,13 @@ Ask yourself: **Does it rhyme with "five" or "give"?**
 | **relay** | REE-lay (noun) / ree-LAY (verb) | Context usually clear |
 | **segment** | SEG-ment (noun) / seg-MENT (verb) | Usually noun |
 | **separate** | SEP-er-it (adj) / SEP-er-ayt (verb) | Context usually clear |
-| **subject** | SUB-jekt (noun) / sub-JEKT (verb) | "Subject to" = verb |
+| **subject** | SUB-jekt (noun, adj) / sub-JEKT (verb) | "Subject them to" = verb (sub-JEKT); "subject to change" = SUB-jekt |
 | **survey** | SUR-vay (noun) / sur-VAY (verb) | Context usually clear |
 | **suspect** | SUS-pekt (noun) / sus-PEKT (verb) | Context usually clear |
 | **torment** | TOR-ment (noun) / tor-MENT (verb) | Context usually clear |
 | **transfer** | TRANS-fer (noun) / trans-FER (verb) | Context usually clear |
 | **transport** | TRANS-port (noun) / trans-PORT (verb) | Context usually clear |
-| **upset** | UP-set (noun/adj) / up-SET (verb) | Usually adjective |
+| **upset** | UP-set (noun: "an upset") / up-SET (verb and most adjective uses) | "I'm upset" = up-SET |
 
 ## Tech Terms & Brand Names
 
@@ -235,8 +235,8 @@ Write the word how it sounds. Looks weird in lyrics but works.
 | read (past) | red | Past tense ambiguous |
 | lead (metal) | led | Metal meaning needed |
 | wound (coil) | wownd | Coil meaning needed |
-| live (alive) | lyve | Alive/living meaning (rhymes with "five") |
-| live (performance) | liv | Live show/broadcast meaning (rhymes with "give") |
+| live (verb) | liv | To live, reside, exist (rhymes with "give") |
+| live (adjective) | lyve | Live show/broadcast meaning (rhymes with "five") |
 
 ### Option 3: Hyphenation
 
